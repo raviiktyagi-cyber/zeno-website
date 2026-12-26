@@ -44,7 +44,7 @@ export default function Solution({ slug }) {
             <p>A 15-minute call. We show this part of ZENO first, then anything else you ask for, and tell you the price.</p>
             <p>Also see: {solutionLinks.filter(([h]) => h !== `/${slug}`).map(([h, n], i) => <span key={h}>{i > 0 && ', '}<a href={h}>{n}</a></span>)}</p>
           </div>
-          <LeadForm source={slug} />
+          <LeadForm source={slug} full />
         </div>
       </section>
     </Layout>

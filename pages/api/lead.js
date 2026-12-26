@@ -33,6 +33,7 @@ async function emailLead(id, lead, saved) {
     `Phone: ${lead.phone}`,
     `City: ${lead.city || '-'}`,
     `Team size: ${lead.team_size || '-'}`,
+    `Main work: ${lead.main_work || '-'}`,
     '',
     `Open WhatsApp chat: https://wa.me/${lead.phone.slice(1)}`,
     '',

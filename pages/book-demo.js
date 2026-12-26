@@ -3,7 +3,7 @@ import LeadForm from '../components/LeadForm';
 
 export default function BookDemo() {
   return (
-    <Layout path="/book-demo" bar={false} title="Book a free demo | ZENO for HVAC contractors"
+    <Layout path="/book-demo" title="Book a free demo | ZENO for HVAC contractors"
       description="See ZENO in a 15-minute call: material, project cost and team work for HVAC contractors. We call you within 24 hours.">
       <section className="demo demo-page">
         <div className="wrap demo-in">
@@ -18,7 +18,7 @@ export default function BookDemo() {
             </ul>
             <p>Keep one BOQ in Excel ready. We load it in front of you.</p>
           </div>
-          <LeadForm source="book-demo" />
+          <LeadForm source="book-demo" full />
         </div>
       </section>
     </Layout>

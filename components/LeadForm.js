@@ -4,9 +4,12 @@ import { captureUTM, getStoredUTM } from '../lib/tracking';
 import { checkLead } from '../lib/leadRules';
 import { leadMessage, waLink } from '../lib/site';
 
-const empty = { name: '', phone: '', company: '', city: '', team_size: '', website: '' };
+const empty = { name: '', phone: '', company: '', city: '', team_size: '', main_work: '', website: '' };
 
-export default function LeadForm({ source }) {
+const WORK = ['Projects', 'Service and AMC', 'Both'];
+
+// full: also asks city and team size (both optional).
+export default function LeadForm({ source, full = false }) {
   const router = useRouter();
   const [form, setForm] = useState(empty);
   const [errors, setErrors] = useState({});
@@ -73,25 +76,29 @@ export default function LeadForm({ source }) {
   );
 
   return (
-    <form className="lead-form" onSubmit={submit} noValidate>
+    <form className="lead-form" aria-label="Book a free demo" onSubmit={submit} noValidate>
       {field('name', 'Your name', { autoComplete: 'name' })}
       {field('phone', 'WhatsApp number', { type: 'tel', inputMode: 'tel', autoComplete: 'tel' })}
       {field('company', 'Company name', { autoComplete: 'organization' })}
-      <div className="field-pair">
-        {field('city', 'City', { autoComplete: 'address-level2' })}
+      {full && <div className="field-pair">
+        {field('city', 'City (optional)', { autoComplete: 'address-level2' })}
         <div className="field">
-          <label htmlFor={`${source}-team_size`}>Team size</label>
-          <select id={`${source}-team_size`} value={form.team_size} onChange={set('team_size')} name="team_size"
-            aria-invalid={errors.team_size ? true : undefined} aria-describedby={errors.team_size ? `${source}-team-err` : undefined}>
+          <label htmlFor={`${source}-team_size`}>Team size (optional)</label>
+          <select id={`${source}-team_size`} value={form.team_size} onChange={set('team_size')} name="team_size">
             <option value="">Choose</option>
             <option>1 to 5</option>
             <option>6 to 15</option>
             <option>16 to 30</option>
             <option>More than 30</option>
           </select>
-          {errors.team_size && <p className="field-err" id={`${source}-team-err`}>{errors.team_size}</p>}
         </div>
-      </div>
+      </div>}
+      <fieldset>
+        <legend>Your main work</legend>
+        <div className="radios">
+          {WORK.map((w) => <label key={w}><input type="radio" name="main_work" value={w} checked={form.main_work === w} onChange={set('main_work')} />{w}</label>)}
+        </div>
+      </fieldset>
       <div className="trap" aria-hidden="true">
         <label>Leave this empty<input tabIndex={-1} autoComplete="off" value={form.website} onChange={set('website')} /></label>
       </div>
