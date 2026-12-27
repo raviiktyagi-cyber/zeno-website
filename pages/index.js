@@ -97,7 +97,7 @@ export default function Home() {
       <p style={{ margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "24px", lineHeight: "1.3" }}>Reception Split AC 1, Green Valley Hospital</p>
       <p style={{ margin: "4px 0 24px", fontSize: "16px", color: "#446160" }}>The machine, and every service done on it</p>
       <div style={{ overflowX: "auto", marginBottom: "20px" }}><img src="/screens/machine.webp" width={1438} height={127} loading="lazy" alt="Machine details: split AC, Daikin, model FTKF50TV, serial DK2024GV0101" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
-      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={304} loading="lazy" alt="Latest service: quarterly AMC visit on 4 December 2026 by Ramesh, indoor fan motor marked defective" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
+      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={520} loading="lazy" alt="Two closed services by Ramesh: AMC visit on 4 December 2026 with the indoor fan motor marked defective, then the motor replaced on 27 December 2026" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
       </>)}
       {tab === 'tally' && (<>
       <p style={{ margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "24px", lineHeight: "1.3" }}>Tally export</p>
@@ -164,8 +164,8 @@ export default function Home() {
       <p style={{ margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.3" }}>Reception Split AC 1</p>
       <p style={{ margin: "4px 0 20px", fontSize: "16px", color: "#446160" }}>Green Valley Hospital, Main Block</p>
       <div style={{ overflowX: "auto", marginBottom: "20px" }}><img src="/screens/machine.webp" width={1438} height={127} loading="lazy" alt="Machine details: split AC, Daikin, model FTKF50TV, serial DK2024GV0101" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
-      <p style={{ margin: "0 0 12px", fontSize: "16px", fontWeight: "600" }}>Service history</p>
-      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={304} loading="lazy" alt="Latest service: quarterly AMC visit on 4 December 2026 by Ramesh, indoor fan motor marked defective" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
+      <p style={{ margin: "0 0 12px", fontSize: "16px", fontWeight: "600" }}>Service history: motor marked faulty, then replaced</p>
+      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={520} loading="lazy" alt="Two closed services by Ramesh: AMC visit on 4 December 2026 with the indoor fan motor marked defective, then the motor replaced on 27 December 2026" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
       </div>
       </section>
       <section id="details" style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "0 32px 128px" }}>
