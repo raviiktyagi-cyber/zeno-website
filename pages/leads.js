@@ -35,7 +35,7 @@ export default function Leads() {
 
   const css = `
     * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f172a; margin: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a3f3b; margin: 0; }
     .wrap { max-width: 1300px; margin: 0 auto; padding: 3rem 1.5rem; }
     .gate { max-width: 360px; margin: 8rem auto; background: white; border-radius: 16px; padding: 2rem; text-align: center; }
     .gate input { width: 100%; padding: 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; margin: 1rem 0; font-size: 14px; }
@@ -81,8 +81,8 @@ export default function Leads() {
             <thead>
               <tr>
                 <th>Date</th><th>Name</th><th>Company</th><th>Phone</th><th>Email</th>
-                <th>City</th><th>Industry</th><th>Team</th><th>System</th><th>Problem</th>
-                <th>Source</th><th>UTM Source</th><th>Campaign</th><th>Ref</th>
+                <th>City</th><th>Industry</th><th>Team</th><th>Main work</th><th>System</th><th>Problem</th>
+                <th>Source</th><th>UTM Source</th><th>Campaign</th><th>Ref</th><th>Alert email</th>
               </tr>
             </thead>
             <tbody>
@@ -96,12 +96,14 @@ export default function Leads() {
                   <td>{l.city}</td>
                   <td>{l.industry}</td>
                   <td>{l.team_size}</td>
+                  <td>{l.main_work}</td>
                   <td>{l.current_system}</td>
                   <td>{l.primary_problem}</td>
                   <td>{l.source}</td>
                   <td>{l.utm_source}</td>
                   <td>{l.utm_campaign}</td>
                   <td>{l.ref_code}</td>
+                  <td>{l.alert_email_sent ? 'Sent' : 'Not sent'}</td>
                 </tr>
               ))}
             </tbody>

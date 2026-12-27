@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /leads
+Disallow: /api/
+
+Sitemap: https://www.zenotech.app/sitemap.xml

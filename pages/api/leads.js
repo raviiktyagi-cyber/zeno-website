@@ -42,6 +42,8 @@ export default async function handler(req, res) {
         team_size: data.team_size || '',
         current_system: data.current_system || '',
         primary_problem: data.primary_problem || '',
+        main_work: data.main_work || '',
+        alert_email_sent: data.alert_email_sent === true,
         message: data.message || '',
         source: data.source || '',
         utm_source: data.utm_source || '',
