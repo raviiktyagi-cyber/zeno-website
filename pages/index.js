@@ -178,6 +178,16 @@ export default function Home() {
       </div>
       <div style={{ boxShadow: "0 24px 60px -30px rgba(4,38,36,.35)", background: "#ffffff", borderRadius: "22px", padding: "40px clamp(24px, 3vw, 40px)", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "32px 52px", marginBottom: "20px" }}>
       <div style={{ flex: "1 1 320px", minWidth: "0" }}>
+      <h3 style={{ margin: "0 0 14px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "28px", lineHeight: "1.2", letterSpacing: "-0.02em", textWrap: "balance" }}>What happened at site today?</h3>
+      <p style={{ margin: "0", color: "#34504f" }}>The site engineer fills one short report: work done, how many people came, what is stuck and the plan for tomorrow. One button shares it on WhatsApp.</p>
+      </div>
+      <div style={{ flex: "1 1 600px", minWidth: "0", boxSizing: "border-box", border: "1px solid #cddedb", borderRadius: "14px", padding: "18px 8px 14px" }}>
+      <p style={{ margin: "0 0 6px", padding: "0 10px", fontWeight: "600" }}>Green Valley Hospital, 5 December 2026</p>
+      <picture><source media="(max-width: 700px)" srcSet="/screens/daily-report-phone.webp" width={1160} height={486} /><img src="/screens/daily-report.webp" width={1440} height={316} loading="lazy" alt="Daily site report: refrigerant piping, 40 metres of copper line laid on the 2nd floor, 4 people at site, 3rd floor drawing pending from the client, drain piping planned for tomorrow" style={{ display: "block", width: "100%", height: "auto" }} /></picture>
+      </div>
+      </div>
+      <div style={{ boxShadow: "0 24px 60px -30px rgba(4,38,36,.35)", background: "#ffffff", borderRadius: "22px", padding: "40px clamp(24px, 3vw, 40px)", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "32px 52px", marginBottom: "20px" }}>
+      <div style={{ flex: "1 1 320px", minWidth: "0" }}>
       <h3 style={{ margin: "0 0 14px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "28px", lineHeight: "1.2", letterSpacing: "-0.02em", textWrap: "balance" }}>Build from the right drawing</h3>
       <p style={{ margin: "0", color: "#34504f" }}>The approved revision is marked For Construction. The old one is marked Superseded. You can see who uploaded it, who approved it and when.</p>
       </div>
