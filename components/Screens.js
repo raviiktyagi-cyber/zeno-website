@@ -14,9 +14,8 @@ export function RequestScreen() {
           <div><dt>Already sent</dt><dd>310 m</dd></div>
           <div><dt>Asking now</dt><dd>60 m</dd></div>
         </dl>
-        <p className="warn">This goes 30 m over the BOQ. Write a reason before approving.</p>
-        <p className="reason">Reason: extra run for server room, client approved on WhatsApp</p>
-        <button type="button" className="btn btn-main" onClick={() => setOk(!ok)}>{ok ? 'Approved. Owner has been told' : 'Approve with reason'}</button>
+        <p className="warn">This goes 30 m over the BOQ.</p>
+        <button type="button" className="btn btn-main" onClick={() => setOk(!ok)}>{ok ? 'Approved' : 'Approve'}</button>
       </div>
     </div>
   );
@@ -27,7 +26,7 @@ export function RateScreen() {
     <div className="scr">
       <div className="scr-top"><strong>Purchase order</strong><span>Copper pipe, 15.9 mm</span></div>
       <table className="mini">
-        <thead><tr><th scope="col">Bought in last 1 year</th><th scope="col">Rate per m</th></tr></thead>
+        <thead><tr><th scope="col">Bought in last 12 months</th><th scope="col">Rate per m</th></tr></thead>
         <tbody>
           <tr className="best"><td>Vendor B, October <b>Lowest</b></td><td>₹598</td></tr>
           <tr><td>Vendor A, today’s quote</td><td>₹612</td></tr>

@@ -16,7 +16,7 @@ export default function Terms() {
         <h2>Your data</h2>
         <p>The data your company enters in ZENO belongs to your company. How we use details given on this website is explained on the <a href="/privacy">Privacy</a> page.</p>
         <h2>Law and contact</h2>
-        <p>Indian law applies. For any question, message us on <a href={waLink('Hi, I have a question about the ZENO terms.')}>WhatsApp at +91 96545 97330</a> or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
+        <p>Indian law applies. For any question, message us on <a href={waLink('Hi, I have a question about the ZENO terms.')}>WhatsApp at +91 98919 06621</a> or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
       </article>
     </Layout>
   );

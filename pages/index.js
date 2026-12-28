@@ -13,7 +13,7 @@ const DESCRIPTION = 'One software for your whole HVAC company. AI BOQ import, pr
 const JSON_LD = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Alphatronix Private Limited', brand: 'ZENO', url: SITE, email: 'raviiktyagi@alphatronix.in', telephone: '+91-9654597330' },
+    { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Alphatronix Private Limited', brand: 'ZENO', url: SITE, email: 'raviiktyagi@alphatronix.in', telephone: '+91-9891906621' },
     { '@type': 'SoftwareApplication', name: 'ZENO', applicationCategory: 'BusinessApplication', operatingSystem: 'Web, Android, iOS', url: SITE, description: DESCRIPTION, publisher: { '@id': `${SITE}/#org` } },
   ],
 };
@@ -95,9 +95,9 @@ export default function Home() {
       </>)}
       {tab === 'machine' && (<>
       <p style={{ margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "24px", lineHeight: "1.3" }}>Reception Split AC 1, Green Valley Hospital</p>
-      <p style={{ margin: "4px 0 24px", fontSize: "16px", color: "#446160" }}>The machine, and every service done on it</p>
+      <p style={{ margin: "4px 0 24px", fontSize: "16px", color: "#446160" }}>The machine, and all jobs linked to it</p>
       <div style={{ overflowX: "auto", marginBottom: "20px" }}><img src="/screens/machine.webp" width={1438} height={127} loading="lazy" alt="Machine details: split AC, Daikin, model FTKF50TV, serial DK2024GV0101" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
-      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={520} loading="lazy" alt="Two closed services by Ramesh: AMC visit on 4 December 2026 with the indoor fan motor marked defective, then the motor replaced on 27 December 2026" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
+      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={520} loading="lazy" alt="Two closed jobs by Ramesh on 27 December 2026: an AMC visit with the indoor fan motor marked defective, and a complaint job where the motor was replaced" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
       </>)}
       {tab === 'tally' && (<>
       <p style={{ margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "24px", lineHeight: "1.3" }}>Tally export</p>
@@ -128,7 +128,7 @@ export default function Home() {
       <section id="boq" style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "0 32px 128px" }}>
       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: "20px 60px", marginBottom: "44px" }}>
       <h2 style={{ flex: "1 1 520px", margin: "0", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "800", fontSize: "clamp(32px, 3.9vw, 54px)", lineHeight: "1.1", letterSpacing: "-0.035em", textWrap: "balance" }}>Upload the BOQ. AI turns it into stages.</h2>
-      <p style={{ flex: "1 1 380px", margin: "0", fontSize: "19px", color: "#34504f" }}>Every client sends a different Excel. ZENO reads it, sorts the items by stage and sets a budget for each one. You check it and say OK.</p>
+      <p style={{ flex: "1 1 380px", margin: "0", fontSize: "19px", color: "#34504f" }}>Every client sends a different Excel. ZENO reads most layouts from the first sheet, sorts the items by stage and sets a budget for each one. You check it and say OK.</p>
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "stretch", justifyContent: "center", gap: "0" }}>
       <div style={{ flex: "1 1 400px", minWidth: "0", boxSizing: "border-box", background: "#cbdfdb", borderRadius: "22px", padding: "32px 30px" }}>
@@ -165,7 +165,7 @@ export default function Home() {
       <p style={{ margin: "4px 0 20px", fontSize: "16px", color: "#446160" }}>Green Valley Hospital, Main Block</p>
       <div style={{ overflowX: "auto", marginBottom: "20px" }}><img src="/screens/machine.webp" width={1438} height={127} loading="lazy" alt="Machine details: split AC, Daikin, model FTKF50TV, serial DK2024GV0101" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
       <p style={{ margin: "0 0 12px", fontSize: "16px", fontWeight: "600" }}>Service history: motor marked faulty, then replaced</p>
-      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={520} loading="lazy" alt="Two closed services by Ramesh: AMC visit on 4 December 2026 with the indoor fan motor marked defective, then the motor replaced on 27 December 2026" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
+      <div style={{ overflowX: "auto" }}><img src="/screens/service-history.webp" width={1438} height={520} loading="lazy" alt="Two closed jobs by Ramesh on 27 December 2026: an AMC visit with the indoor fan motor marked defective, and a complaint job where the motor was replaced" style={{ display: "block", width: "100%", minWidth: "600px", height: "auto" }} /></div>
       </div>
       </section>
       <section id="details" style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "0 32px 128px" }}>
@@ -211,7 +211,7 @@ export default function Home() {
       </section>
       <section id="modules" className="deep" style={{ color: "#ffffff" }}>
       <div style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "96px 32px 100px" }}>
-      <h2 style={{ margin: "0 0 52px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "800", fontSize: "clamp(32px, 3.9vw, 54px)", lineHeight: "1.1", letterSpacing: "-0.035em", maxWidth: "16em", textWrap: "balance" }}>14 modules. One login. Switch on only what you need.</h2>
+      <h2 style={{ margin: "0 0 52px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "800", fontSize: "clamp(32px, 3.9vw, 54px)", lineHeight: "1.1", letterSpacing: "-0.035em", maxWidth: "16em", textWrap: "balance" }}>One login. ZENO switches modules on or off for you.</h2>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "44px 40px" }}>
       <div><h3 style={{ margin: "0 0 14px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.3" }}>Win and run projects</h3><ul style={{ margin: "0", padding: "0", listStyle: "none", color: "#bcd8d3", lineHeight: "2" }}><li>CRM</li><li>Projects and AI BOQ</li><li>Subcontractors</li></ul></div>
       <div><h3 style={{ margin: "0 0 14px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.3" }}>Control material</h3><ul style={{ margin: "0", padding: "0", listStyle: "none", color: "#bcd8d3", lineHeight: "2" }}><li>Material request</li><li>Purchase</li><li>Store</li><li>Inventory</li><li>Issue and return</li></ul></div>
@@ -222,7 +222,7 @@ export default function Home() {
         <h3>Need something your own way?</h3>
         <div>
           <p>No two HVAC companies work exactly the same. You may want ZENO linked to your Zoho Mail, a report in your own format, or one extra approval step. Tell us what you need. Before you pay, we tell you if it can be done, how long it takes and what it costs.</p>
-          <a href="https://wa.me/919654597330?text=Hi%2C%20I%20want%20to%20ask%20if%20ZENO%20can%20do%20this%20for%20my%20HVAC%20company%3A%20">Ask us on WhatsApp</a>
+          <a href="https://wa.me/919891906621?text=Hi%2C%20I%20want%20to%20ask%20if%20ZENO%20can%20do%20this%20for%20my%20HVAC%20company%3A%20">Ask us on WhatsApp</a>
         </div>
       </div>
       </div>
@@ -241,7 +241,7 @@ export default function Home() {
       <div style={{ flex: "1 1 460px", minWidth: "0" }}>
       <h2 style={{ margin: "0 0 22px", fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: "800", fontSize: "clamp(36px, 4.6vw, 64px)", lineHeight: "1.06", letterSpacing: "-0.035em", textWrap: "balance" }}>Take your Sunday back.</h2>
       <p style={{ margin: "0", fontSize: "20px", color: "#cfe3e0", maxWidth: "30em" }}>Bring one of your own BOQs to the demo. We will put it into ZENO in front of you, and you decide if it fits your company.</p>
-      <p style={{ margin: "28px 0 0", fontSize: "18px", color: "#cfe3e0" }}>Don't like forms? <a href="https://wa.me/919654597330?text=Hi%2C%20I%20want%20a%20ZENO%20demo%20for%20my%20HVAC%20company." style={{ color: "#f3bd97", fontWeight: "600", display: "inline-block", padding: "10px 0" }}>WhatsApp us on +91 96545 97330</a></p>
+      <p style={{ margin: "28px 0 0", fontSize: "18px", color: "#cfe3e0" }}>Don't like forms? <a href="https://wa.me/919891906621?text=Hi%2C%20I%20want%20a%20ZENO%20demo%20for%20my%20HVAC%20company." style={{ color: "#f3bd97", fontWeight: "600", display: "inline-block", padding: "10px 0" }}>WhatsApp us on +91 98919 06621</a></p>
       </div>
       <LeadForm source="home" />
       </div>
@@ -253,7 +253,7 @@ export default function Home() {
         {[...solutionLinks, ['/book-demo', 'Book a free demo'], ['/privacy', 'Privacy'], ['/terms', 'Terms']].map(([h, n]) => <a key={h} href={h} style={{ color: "#ffffff", padding: "10px 0" }}>{n}</a>)}
       </nav>
       <span>ZENO is a product of Alphatronix Private Limited, New Delhi. {TRUST.join(', ')}</span>
-      <span style={{ display: "flex", flexWrap: "wrap", gap: "4px 28px" }}><a href="https://wa.me/919654597330" style={{ color: "#ffffff", padding: "10px 0" }}>WhatsApp +91 96545 97330</a><a href="mailto:raviiktyagi@alphatronix.in" style={{ color: "#ffffff", padding: "10px 0" }}>raviiktyagi@alphatronix.in</a></span>
+      <span style={{ display: "flex", flexWrap: "wrap", gap: "4px 28px" }}><a href="https://wa.me/919891906621" style={{ color: "#ffffff", padding: "10px 0" }}>WhatsApp +91 98919 06621</a><a href="mailto:raviiktyagi@alphatronix.in" style={{ color: "#ffffff", padding: "10px 0" }}>raviiktyagi@alphatronix.in</a></span>
       </div>
       </footer>
       </div>

@@ -3,7 +3,7 @@ import { useState } from 'react';
 // Example figures only. They add up: 140 + 210 + 150 = 500.
 const stops = [
   { id: 'store', name: 'Main store', qty: 140, lines: [['Last issue', '150 m to City hospital, 12 Dec'], ['Balance', '140 m in stock']] },
-  { id: 'office', name: 'Sector 62 office', qty: 210, flag: '30 m over budget', lines: [['Received by', 'Arjun, site engineer'], ['Project budget', '180 m'], ['Extra sent', '30 m, manager has been told']] },
+  { id: 'office', name: 'Sector 62 office', qty: 210, flag: '30 m over budget', lines: [['Received by', 'Arjun, site engineer'], ['Project budget', '180 m'], ['Extra sent', '30 m']] },
   { id: 'hospital', name: 'City hospital', qty: 150, lines: [['Received by', 'Imran, site engineer'], ['Project budget', '220 m'], ['Can still be sent', '70 m']] },
 ];
 

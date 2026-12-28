@@ -14,7 +14,7 @@ export default function Privacy() {
         <h2>Where it is kept</h2>
         <p>Your request is stored with Google Firebase and sent to us through an email service. The website is hosted on Vercel. If you continue on WhatsApp, WhatsApp’s own privacy policy applies there.</p>
         <h2>Seeing, correcting or deleting your details</h2>
-        <p>Message us on <a href={waLink('Hi, I have a request about my details on the ZENO website.')}>WhatsApp at +91 96545 97330</a> or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>, and we will show, correct or delete what we hold about you.</p>
+        <p>Message us on <a href={waLink('Hi, I have a request about my details on the ZENO website.')}>WhatsApp at +91 98919 06621</a> or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>, and we will show, correct or delete what we hold about you.</p>
       </article>
     </Layout>
   );
