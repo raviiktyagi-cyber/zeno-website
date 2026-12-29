@@ -1,5 +1,6 @@
 import Head from 'next/head';
 import { useState, useEffect } from 'react';
+import Film from '../components/Film';
 import LeadForm from '../components/LeadForm';
 import { TechPhone } from '../components/Screens';
 import { solutionLinks } from '../lib/solutions';
@@ -15,6 +16,10 @@ const JSON_LD = {
   '@graph': [
     { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Alphatronix Private Limited', brand: 'ZENO', url: SITE, email: 'raviiktyagi@alphatronix.in', telephone: '+91-9891906621' },
     { '@type': 'SoftwareApplication', name: 'ZENO', applicationCategory: 'BusinessApplication', operatingSystem: 'Web, Android, iOS', url: SITE, description: DESCRIPTION, publisher: { '@id': `${SITE}/#org` } },
+    ...[
+      ['zeno-14-modules', 'ZENO: 14 modules for HVAC contractors', 'One AC job, followed through all 14 ZENO modules, from the first enquiry to accounts.', 'PT1M31S'],
+      ['zeno-app-demo', 'ZENO app demo: where did the profit go?', 'One HVAC project in the ZENO app: BOQ, material, daily report, service history and project cost.', 'PT1M26S'],
+    ].map(([file, name, description, duration]) => ({ '@type': 'VideoObject', name, description, duration, uploadDate: '2026-12-29T00:00:00+05:30', thumbnailUrl: `${SITE}/videos/${file}-1600.webp`, contentUrl: `${SITE}/videos/${file}.mp4`, publisher: { '@id': `${SITE}/#org` } })),
   ],
 };
 
@@ -35,6 +40,14 @@ const TRAIL = [
 export default function Home() {
   const [tab, setTab] = useState('profit');
   useEffect(() => { captureUTM(); }, []);
+
+  // The hero button starts the video itself, so one press is enough.
+  const watch = (e) => {
+    e.preventDefault();
+    const film = document.getElementById('film');
+    film.scrollIntoView({ block: 'center' });
+    film.querySelector('.film-start, .film-end button')?.click();
+  };
 
   return (
     <>
@@ -72,10 +85,13 @@ export default function Home() {
       <p style={{ margin: "0", fontSize: "21px", lineHeight: "1.55", color: "#c6dfda", maxWidth: "35em", textWrap: "pretty" }}>Projects, service, stock, expenses and Tally export, all connected. Your team enters the work once, ZENO does the rest, and you get your evenings back.</p>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px", paddingTop: "6px" }}>
       <a href="#demo" style={{ textDecoration: "none", background: "#a9572a", color: "#ffffff", fontSize: "18px", fontWeight: "600", padding: "17px 28px", borderRadius: "12px" }}>Book a free demo</a>
-      <a href="#connected" style={{ textDecoration: "none", color: "#ffffff", fontSize: "18px", fontWeight: "600", padding: "16px 26px", borderRadius: "12px", border: "1px solid #6f9b95" }}>See how it connects</a>
+      <a href="#film" onClick={watch} style={{ textDecoration: "none", color: "#ffffff", fontSize: "18px", fontWeight: "600", padding: "16px 26px", borderRadius: "12px", border: "1px solid #6f9b95" }}>Watch in 90 seconds</a>
       </div>
       </section>
       </div>
+      <section aria-label="ZENO in 90 seconds" className="hero-film">
+        <Film id="film" name="zeno-14-modules" title="ZENO and its 14 modules" label="Watch in 90 seconds" captions />
+      </section>
       <section aria-label="ZENO screens" className="hero-screens" style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "0 32px 120px" }}>
       <div style={{ display: "flex", flexWrap: "wrap", background: "#ffffff", borderRadius: "22px", overflow: "hidden", boxShadow: "0 2px 6px rgba(4,38,36,.08), 0 50px 100px -30px rgba(4,38,36,.45)" }}>
       <div style={{ flex: "1 1 270px", boxSizing: "border-box", background: "linear-gradient(180deg, #0a3f3b, #042624)", color: "#ffffff", padding: "32px 22px", display: "flex", flexDirection: "column", gap: "8px" }}>
@@ -235,6 +251,14 @@ export default function Home() {
       <dl style={{ margin: "0", maxWidth: "600px" }}><div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "20px", padding: "15px 0", borderTop: "1px solid #a6c2be" }}><dt><strong style={{ fontWeight: "600" }}>Owner and manager</strong><br /><span style={{ fontSize: "16px", color: "#34504f" }}>Approvals, project cost and team activity</span></dt><dd style={{ margin: "0", whiteSpace: "nowrap", fontSize: "16px" }}>18 videos</dd></div><div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "20px", padding: "15px 0", borderTop: "1px solid #a6c2be" }}><dt><strong style={{ fontWeight: "600" }}>Project engineer</strong><br /><span style={{ fontSize: "16px", color: "#34504f" }}>BOQ, checklist and project progress</span></dt><dd style={{ margin: "0", whiteSpace: "nowrap", fontSize: "16px" }}>3 videos</dd></div><div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "20px", padding: "15px 0", borderTop: "1px solid #a6c2be" }}><dt><strong style={{ fontWeight: "600" }}>Site engineer</strong><br /><span style={{ fontSize: "16px", color: "#34504f" }}>Material requests and daily reports</span></dt><dd style={{ margin: "0", whiteSpace: "nowrap", fontSize: "16px" }}>8 videos</dd></div><div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "20px", padding: "15px 0", borderTop: "1px solid #a6c2be" }}><dt><strong style={{ fontWeight: "600" }}>Technician</strong><br /><span style={{ fontSize: "16px", color: "#34504f" }}>His own jobs, machines and tools</span></dt><dd style={{ margin: "0", whiteSpace: "nowrap", fontSize: "16px" }}>2 videos</dd></div></dl>
       </div>
       <div className="site team-phone"><TechPhone /><p>Example of a technician's screen.</p></div>
+      </section>
+      <section id="working" className="working">
+        <div className="working-head">
+          <h2>See ZENO working</h2>
+          <p>One hospital project in the app: BOQ, copper, daily report, service history and the final margin.</p>
+        </div>
+        <Film name="zeno-app-demo" title="ZENO app demo" label="Watch the app" spot="right" />
+        <p className="film-note">App screens with demo company data. The Excel animation and the technician's phone are examples.</p>
       </section>
       <section id="demo" className="deep" style={{ color: "#ffffff" }}>
       <div style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "104px 32px", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "52px 80px" }}>
