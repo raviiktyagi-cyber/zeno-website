@@ -1306,3 +1306,69 @@
 .site .hero-side .trace-head { background: #fff; color: var(--ink); }
 .site .hero .scr, .site .hero .stage { box-shadow: 0 30px 70px -20px rgba(0, 0, 0, .5); }
 .site .hero .stage-foot { background: #0a3f3b; }
+
+/* Blog */
+.site .blog, .site .post {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+.site .blog-intro {
+  margin-top: 1rem;
+  max-width: 60ch;
+}
+.site .blog-list {
+  margin-top: 2.5rem;
+  max-width: 760px;
+}
+.site .blog-list li {
+  display: grid;
+  gap: 0.6rem;
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+.site .blog-list h2 {
+  max-width: none;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  line-height: 1.2;
+}
+.site .blog-list h2 a {
+  color: inherit;
+}
+.site .blog time, .site .post time {
+  font-size: 1rem;
+}
+.site .post {
+  max-width: 720px;
+}
+.site .post h1 {
+  margin-block: 1.25rem 0.9rem;
+  font-size: clamp(2rem, 4.2vw, 3rem);
+}
+.site .post h2 {
+  margin-top: 2.5rem;
+  max-width: none;
+  font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+}
+.site .post > p, .site .post ul, .site .post ol {
+  margin-top: 1rem;
+}
+.site .post ul, .site .post ol {
+  display: grid;
+  gap: 0.5rem;
+  padding-left: 1.4rem;
+}
+.site .post ul {
+  list-style: disc;
+}
+.site .post ol {
+  list-style: decimal;
+}
+.site .post-cta {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
