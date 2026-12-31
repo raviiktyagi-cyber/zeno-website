@@ -30,6 +30,7 @@ export default function Layout({ title, description, path, noindex, children }) 
           <nav aria-label="Main">
             {solutionLinks.map(([h, n]) => <a key={h} href={h}>{n}</a>)}
             <a href="/#team">Training</a>
+            <a href="/blog">Blog</a>
           </nav>
           <a className="btn btn-main btn-small" href="/book-demo">Book free demo</a>
         </div>
@@ -43,6 +44,7 @@ export default function Layout({ title, description, path, noindex, children }) 
           </div>
           <nav aria-label="Footer">
             {solutionLinks.map(([h, n]) => <a key={h} href={h}>{n}</a>)}
+            <a href="/blog">Blog</a>
             <a href="/book-demo">Book free demo</a>
             <a href={waLink(GENERAL_MESSAGE)}>WhatsApp +91 98919 06621</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>

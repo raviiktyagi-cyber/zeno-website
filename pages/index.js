@@ -75,6 +75,7 @@ export default function Home() {
       <a href="#machines" style={{ textDecoration: "none", padding: "12px 0" }}>Service history</a>
       <a href="#modules" style={{ textDecoration: "none", padding: "12px 0" }}>Modules</a>
       <a href="#team" style={{ textDecoration: "none", padding: "12px 0" }}>Training</a>
+      <a href="/blog" style={{ textDecoration: "none", padding: "12px 0" }}>Blog</a>
       <a href="#demo" style={{ textDecoration: "none", color: "#06282b", background: "#ffffff", borderRadius: "10px", padding: "13px 20px", fontWeight: "600" }}>Book a demo</a>
       </nav>
       </header>
@@ -274,7 +275,7 @@ export default function Home() {
       <footer style={{ background: "#042624", color: "#cfe3e0" }}>
       <div style={{ maxWidth: "1280px", margin: "0 auto", boxSizing: "border-box", padding: "34px 32px 104px", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "14px 40px", fontSize: "16px", borderTop: "1px solid #2b5551" }}>
       <nav aria-label="Footer" style={{ flex: "1 1 100%", display: "flex", flexWrap: "wrap", gap: "4px 28px", paddingBottom: "10px" }}>
-        {[...solutionLinks, ['/book-demo', 'Book a free demo'], ['/privacy', 'Privacy'], ['/terms', 'Terms']].map(([h, n]) => <a key={h} href={h} style={{ color: "#ffffff", padding: "10px 0" }}>{n}</a>)}
+        {[...solutionLinks, ['/blog', 'Blog'], ['/book-demo', 'Book a free demo'], ['/privacy', 'Privacy'], ['/terms', 'Terms']].map(([h, n]) => <a key={h} href={h} style={{ color: "#ffffff", padding: "10px 0" }}>{n}</a>)}
       </nav>
       <span>ZENO is a product of Alphatronix Private Limited, New Delhi. {TRUST.join(', ')}</span>
       <span style={{ display: "flex", flexWrap: "wrap", gap: "4px 28px" }}><a href="https://wa.me/919891906621" style={{ color: "#ffffff", padding: "10px 0" }}>WhatsApp +91 98919 06621</a><a href="mailto:raviiktyagi@alphatronix.in" style={{ color: "#ffffff", padding: "10px 0" }}>raviiktyagi@alphatronix.in</a></span>
